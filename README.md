@@ -1,17 +1,29 @@
-# howtocreat
+# Minghan Yang · 杨明翰
 
-## About me
+I’m an undergraduate studying artificial intelligence at Macau University of Science and Technology (MUST). I work with Python on applied AI projects and use Unity and C# to build games and AR prototypes. I’m interested in human–computer interaction.
 
-Hi, I’m **Minghan Yang**, an undergraduate studying artificial intelligence at Macau University of Science and Technology (MUST). I’m interested in applied AI, game development, and human–computer interaction.
+[中文介绍](#关于我)
 
-I work mainly with Python and use Unity and C# to build games and AR prototypes. I built a handwritten digit classifier using [k-nearest neighbors (KNN)](https://github.com/howtocreat/mnist-knn) and remade my original Python text game, [2087 Dungeons](https://github.com/howtocreat/2087-dungeons), as a 3D survival adventure in Unity.
+## Projects
+
+- **[MNIST KNN](https://github.com/howtocreat/mnist-knn)** recognizes handwritten digits in Python. It includes a predictor for individual images and scripts to compare my k-nearest neighbors implementation with scikit-learn. The original coursework report recorded **97.17% accuracy at k = 3**.
+- **[2087 Dungeons](https://github.com/howtocreat/2087-dungeons)** is a 3D Unity remake of my original Python text adventure. Players explore an underground city, mine for resources, trade, and fight through a quarantine zone. The repository includes the original Python source. [Play on Windows](https://github.com/howtocreat/2087-dungeons#play-on-windows)
+- **[Casino · 澳门雅局](https://github.com/howtocreat/Casino)** is an offline Unity simulation of a Macau-style casino floor. It uses virtual chips and simulates how AI patrons move between tables. The C# game rules and settlement logic can be tested independently of Unity. [Download for Windows](https://github.com/howtocreat/Casino#download-and-play)
+
+## Recognition
 
 My team won a **national second prize** in the undergraduate division of the **2026 Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM)**. [Official results](https://www.mcm.edu.cn/upload_cn/node/799/j7YmQFsf47493bfdf0368e34fb3dfa0f306cf934.pdf#page=34)
 
 ## 关于我
 
-你好，我是**杨明翰**，在澳门科技大学读人工智能专业本科。我对人工智能应用、游戏开发和人机交互感兴趣。
+我是杨明翰，目前在澳门科技大学读人工智能专业本科。我用 Python 做人工智能应用项目，也用 Unity 和 C# 开发游戏和 AR 原型，对人机交互感兴趣。
 
-我主要用 Python 开发，也用 Unity 和 C# 做游戏和 AR 原型。我用 [K 近邻（KNN）算法](https://github.com/howtocreat/mnist-knn)做过手写数字识别，也把自己用 Python 写的文字游戏 [2087 Dungeons](https://github.com/howtocreat/2087-dungeons) 用 Unity 重制成了 3D 生存冒险游戏。
+### 项目
+
+- **[MNIST 手写数字识别](https://github.com/howtocreat/mnist-knn)** 用 Python 实现 K 近邻分类，支持单张图片预测，也提供与 scikit-learn 对照的实验脚本。原课程报告记录的最佳准确率为 **97.17%（k = 3）**。
+- **[2087 Dungeons](https://github.com/howtocreat/2087-dungeons)** 是我把自己写的 Python 文字冒险重制成的 Unity 3D 生存游戏。玩家可以在地下城探索、采矿、交易和战斗，仓库里也保留了原版源码。
+- **[Casino · 澳门雅局](https://github.com/howtocreat/Casino)** 是一款使用虚拟筹码的澳门风格离线模拟游戏。场内有会在不同桌台之间活动的 AI 玩家，C# 游戏规则和结算逻辑可以脱离 Unity 单独测试。
+
+### 获奖
 
 我和队友在 **2026 年高教社杯全国大学生数学建模竞赛**中获得了**本科组全国二等奖**。[官方获奖名单](https://www.mcm.edu.cn/upload_cn/node/799/j7YmQFsf47493bfdf0368e34fb3dfa0f306cf934.pdf#page=34)
