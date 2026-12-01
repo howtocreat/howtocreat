@@ -8,7 +8,7 @@ I’m an undergraduate studying artificial intelligence at Macau University of S
 
 - **[MNIST KNN](https://github.com/howtocreat/mnist-knn)** recognizes handwritten digits in Python. It includes a predictor for individual images and scripts to compare my k-nearest neighbors implementation with scikit-learn. The original coursework report recorded **97.17% accuracy at k = 3**.
 - **[2087 Dungeons](https://github.com/howtocreat/2087-dungeons)** is a 3D Unity remake of my original Python text adventure. Players explore an underground city, mine for resources, trade, and fight through a quarantine zone. The repository includes the original Python source. [Play on Windows](https://github.com/howtocreat/2087-dungeons#play-on-windows)
-- **[Casino · 澳门雅局](https://github.com/howtocreat/Casino)** is an offline Unity simulation of a Macau-style casino floor. It uses virtual chips and simulates how AI patrons move between tables. The C# game rules and settlement logic can be tested independently of Unity. [Download for Windows](https://github.com/howtocreat/Casino#download-and-play)
+- **[Casino](https://github.com/howtocreat/Casino)** is an offline Unity simulation of a Macau-style casino floor. It uses virtual chips and simulates how AI patrons move between tables. The C# game rules and settlement logic can be tested independently of Unity. [Download for Windows](https://github.com/howtocreat/Casino#download-and-play)
 
 ## Recognition
 
