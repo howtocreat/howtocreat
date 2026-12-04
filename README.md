@@ -4,11 +4,16 @@ I’m an undergraduate studying artificial intelligence at Macau University of S
 
 [中文介绍](#关于我)
 
-## Projects
+## Selected Projects
 
 - **[MNIST KNN](https://github.com/howtocreat/mnist-knn)** recognizes handwritten digits in Python. It includes a predictor for individual images and scripts to compare my k-nearest neighbors implementation with scikit-learn. The original coursework report recorded **97.17% accuracy at k = 3**. [View the benchmark setup](https://github.com/howtocreat/mnist-knn#reproduce-the-experiment)
+- **[AlphaPulse-Public](https://github.com/howtocreat/AlphaPulse-Public)** is a market forecasting and paper trading dashboard. Its Windows demo uses synthetic data to show forecasts, calibration, and simulated trades. [Try the offline demo](https://github.com/howtocreat/AlphaPulse-Public#try-the-offline-demo-on-windows)
 - **[2087 Dungeons](https://github.com/howtocreat/2087-dungeons)** is a 3D Unity remake of my original Python text adventure. Players explore an underground city, mine for resources, trade, and fight through a quarantine zone. The repository includes the original Python source. [Play on Windows](https://github.com/howtocreat/2087-dungeons#play-on-windows)
-- **[Casino](https://github.com/howtocreat/Casino)** is an offline Unity simulation of a Macau-style casino floor. The latest version has implemented LAN multiplayer. It uses virtual chips and simulates how AI patrons move between tables. The C# game rules and settlement logic can be tested independently of Unity. [Download for Windows](https://github.com/howtocreat/Casino#download-and-play)
+
+## Current Focus
+
+- I’m writing the **[Codex and Antigravity Guide](https://github.com/howtocreat/codex-antigravity-guide)** for beginners on Windows. It covers getting started, reviewing changes, and using both tools in the same Git repository.
+- I’m continuing to develop **[AlphaPulse-Public](https://github.com/howtocreat/AlphaPulse-Public)** and maintain its offline Windows demo.
 
 ## Recognition
 
@@ -18,11 +23,16 @@ My team won a **national second prize** in the undergraduate division of the **2
 
 我是杨明翰，目前在澳门科技大学读人工智能专业本科。我用 Python 做人工智能应用项目，也用 Unity 和 C# 开发游戏和 AR 原型，对人机交互感兴趣。
 
-### 项目
+### 代表项目
 
 - **[MNIST 手写数字识别](https://github.com/howtocreat/mnist-knn)** 用 Python 实现 K 近邻分类，支持单张图片预测，也提供与 scikit-learn 对照的实验脚本。原课程报告记录的最佳准确率为 **97.17%（k = 3）**。 [查看实验步骤](https://github.com/howtocreat/mnist-knn#reproduce-the-experiment)
+- **[AlphaPulse-Public](https://github.com/howtocreat/AlphaPulse-Public)** 是一个市场预测与模拟交易看板。Windows 演示版使用合成数据，可查看预测、校准结果和模拟交易。 [体验离线演示](https://github.com/howtocreat/AlphaPulse-Public#try-the-offline-demo-on-windows)
 - **[2087 Dungeons](https://github.com/howtocreat/2087-dungeons)** 是我把自己写的 Python 文字冒险重制成的 Unity 3D 生存游戏。玩家可以在地下城探索、采矿、交易和战斗，仓库里也保留了原版源码。
-- **[Casino · 澳门雅局](https://github.com/howtocreat/Casino)** 是一款使用虚拟筹码的澳门风格离线模拟游戏。最新的版本已经实装了局域网联机玩法。场内有会在不同桌台之间活动的 AI 玩家，C# 游戏规则和结算逻辑可以脱离 Unity 单独测试。
+
+### 正在推进的项目
+
+- 我在编写 **[Codex 与 Antigravity 教程](https://github.com/howtocreat/codex-antigravity-guide)**，介绍如何在 Windows 上入门、检查 AI 做的修改，以及用两款工具协作维护同一个 Git 仓库。
+- 我在继续开发 **[AlphaPulse-Public](https://github.com/howtocreat/AlphaPulse-Public)**，并维护它的 Windows 离线演示版。
 
 ### 获奖
 
