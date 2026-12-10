@@ -10,6 +10,7 @@ I’m an undergraduate studying artificial intelligence at Macau University of S
 
 - **Casino v3.1.1** brings a redesigned Macau lobby, automatic solo saves, and new features for 2–8 player LAN Texas Hold’em, including spectators and hand replays. [Download for Windows](https://github.com/howtocreat/Casino/releases/download/v3.1.1/Casino-3.1.1-Windows-x64.exe)
 - **Place of Freedom v1.2.0** packs **14 playable versions of 12 games** into one offline browser arcade. Play Snake, Tetris, Minesweeper, Sudoku, Chess, Xiangqi, and more from a single launcher. [Download the all-games ZIP](https://github.com/howtocreat/Place-of-freedom/releases/download/v1.2.0/place-of-freedom-all-games-v1.2.0.zip)
+- **AlphaPulse-Public v1.9.1** adds an interactive candlestick chart, a personal paper-trading desk with simulated order previews, and historical forecast replay in the source build. The offline Windows demo uses synthetic data. [Get the Windows demo](https://github.com/howtocreat/AlphaPulse-Public/releases/tag/v1.9.1)
 
 ## Selected Projects
 
@@ -24,7 +25,7 @@ I’m an undergraduate studying artificial intelligence at Macau University of S
 
 ## Recognition
 
-My team won a **national second prize** in the undergraduate division of the **2026 Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM)**. [Official results](https://www.mcm.edu.cn/upload_cn/node/799/j7YmQFsf47493bfdf0368e34fb3dfa0f306cf934.pdf#page=34)
+My team won a **national second prize** in the undergraduate division of the **2026 Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM)**. [Official results (page 34)](https://www.mcm.edu.cn/upload_cn/node/801/6KPommTT47493bfdf0368e34fb3dfa0f306cf934.pdf#page=34)
 
 ## 关于我
 
@@ -36,6 +37,7 @@ My team won a **national second prize** in the undergraduate division of the **2
 
 - **Casino v3.1.1** 迎来 3.x 大更新。澳门风格大厅重新设计，单人进度自动保存，2–8 人局域网德州扑克新增观战和牌局回放。 [下载 Windows 版](https://github.com/howtocreat/Casino/releases/download/v3.1.1/Casino-3.1.1-Windows-x64.exe)
 - **Place of Freedom v1.2.0** 变成离线游戏全家桶，一个 ZIP 打包 **12 类游戏、14 个可玩版本**。解压后打开 `index.html`，就能玩贪吃蛇、俄罗斯方块、扫雷、数独、国际象棋、中国象棋等。 [下载游戏全家桶](https://github.com/howtocreat/Place-of-freedom/releases/download/v1.2.0/place-of-freedom-all-games-v1.2.0.zip)
+- **AlphaPulse-Public v1.9.1** 新增交互式 K 线、个人模拟交易台和订单预览，源码版还支持历史预测回放。Windows 离线演示使用合成数据。 [下载 Windows 演示版](https://github.com/howtocreat/AlphaPulse-Public/releases/tag/v1.9.1)
 
 ### 代表项目
 
@@ -50,4 +52,4 @@ My team won a **national second prize** in the undergraduate division of the **2
 
 ### 获奖
 
-我和队友在 **2026 年高教社杯全国大学生数学建模竞赛**中获得了**本科组全国二等奖**。[官方获奖名单](https://www.mcm.edu.cn/upload_cn/node/799/j7YmQFsf47493bfdf0368e34fb3dfa0f306cf934.pdf#page=34)
+我和队友在 **2026 年高教社杯全国大学生数学建模竞赛**中获得了**本科组全国二等奖**。[官方获奖名单（第 34 页）](https://www.mcm.edu.cn/upload_cn/node/801/6KPommTT47493bfdf0368e34fb3dfa0f306cf934.pdf#page=34)
