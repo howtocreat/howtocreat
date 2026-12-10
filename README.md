@@ -14,7 +14,7 @@ I’m an undergraduate studying artificial intelligence at Macau University of S
 ## Selected Projects
 
 - **[MNIST KNN](https://github.com/howtocreat/mnist-knn)** recognizes handwritten digits in Python. It includes a predictor for individual images and scripts to compare my k-nearest neighbors implementation with scikit-learn. The original coursework report recorded **97.17% accuracy at k = 3**. [View the benchmark setup](https://github.com/howtocreat/mnist-knn#reproduce-the-experiment)
-- **[AlphaPulse-Public](https://github.com/howtocreat/AlphaPulse-Public)** is a market forecasting and paper trading dashboard. Its Windows demo uses synthetic data to show forecasts, calibration, and simulated trades. [Try the offline demo](https://github.com/howtocreat/AlphaPulse-Public#try-the-offline-demo-on-windows)
+- **[AlphaPulse-Public](https://github.com/howtocreat/AlphaPulse-Public)** combines stock forecast evaluation with a personal paper-trading desk. The offline Windows demo uses synthetic data to explore candlestick charts, order previews, and forecast calibration. [Get the Windows demo](https://github.com/howtocreat/AlphaPulse-Public/releases/latest)
 - **[2087 Dungeons](https://github.com/howtocreat/2087-dungeons)** is a 3D Unity remake of my original Python text adventure. Players explore an underground city, mine for resources, trade, and fight through a quarantine zone. The repository includes the original Python source. [Play on Windows](https://github.com/howtocreat/2087-dungeons#play-on-windows)
 
 ## Current Focus
@@ -40,7 +40,7 @@ My team won a **national second prize** in the undergraduate division of the **2
 ### 代表项目
 
 - **[MNIST 手写数字识别](https://github.com/howtocreat/mnist-knn)** 用 Python 实现 K 近邻分类，支持单张图片预测，也提供与 scikit-learn 对照的实验脚本。原课程报告记录的最佳准确率为 **97.17%（k = 3）**。 [查看实验步骤](https://github.com/howtocreat/mnist-knn#reproduce-the-experiment)
-- **[AlphaPulse-Public](https://github.com/howtocreat/AlphaPulse-Public)** 是一个市场预测与模拟交易看板。Windows 演示版使用合成数据，可查看预测、校准结果和模拟交易。 [体验离线演示](https://github.com/howtocreat/AlphaPulse-Public#try-the-offline-demo-on-windows)
+- **[AlphaPulse-Public](https://github.com/howtocreat/AlphaPulse-Public)** 提供美股预测评估和个人模拟交易台。Windows 离线演示使用合成数据，可查看 K 线、预览模拟订单和检查预测校准。 [下载 Windows 演示版](https://github.com/howtocreat/AlphaPulse-Public/releases/latest)
 - **[2087 Dungeons](https://github.com/howtocreat/2087-dungeons)** 是我把自己写的 Python 文字冒险重制成的 Unity 3D 生存游戏。玩家可以在地下城探索、采矿、交易和战斗，仓库里也保留了原版源码。
 
 ### 正在推进的项目
