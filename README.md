@@ -4,6 +4,13 @@ I’m an undergraduate studying artificial intelligence at Macau University of S
 
 [中文介绍](#关于我)
 
+## Latest Updates!
+
+**December 10, 2026**
+
+- **Casino v3.1.1** brings a redesigned Macau lobby, automatic solo saves, and new features for 2–8 player LAN Texas Hold’em, including spectators and hand replays. [Download for Windows](https://github.com/howtocreat/Casino/releases/download/v3.1.1/Casino-3.1.1-Windows-x64.exe)
+- **Place of Freedom v1.2.0** packs **14 playable versions of 12 games** into one offline browser arcade. Play Snake, Tetris, Minesweeper, Sudoku, Chess, Xiangqi, and more from a single launcher. [Download the all-games ZIP](https://github.com/howtocreat/Place-of-freedom/releases/download/v1.2.0/place-of-freedom-all-games-v1.2.0.zip)
+
 ## Selected Projects
 
 - **[MNIST KNN](https://github.com/howtocreat/mnist-knn)** recognizes handwritten digits in Python. It includes a predictor for individual images and scripts to compare my k-nearest neighbors implementation with scikit-learn. The original coursework report recorded **97.17% accuracy at k = 3**. [View the benchmark setup](https://github.com/howtocreat/mnist-knn#reproduce-the-experiment)
@@ -22,6 +29,13 @@ My team won a **national second prize** in the undergraduate division of the **2
 ## 关于我
 
 我是杨明翰，目前在澳门科技大学读人工智能专业本科。我用 Python 做人工智能应用项目，也用 Unity 和 C# 开发游戏和 AR 原型，对人机交互感兴趣。
+
+### 最新更新！
+
+**2026 年 12 月 10 日**
+
+- **Casino v3.1.1** 迎来 3.x 大更新。澳门风格大厅重新设计，单人进度自动保存，2–8 人局域网德州扑克新增观战和牌局回放。 [下载 Windows 版](https://github.com/howtocreat/Casino/releases/download/v3.1.1/Casino-3.1.1-Windows-x64.exe)
+- **Place of Freedom v1.2.0** 变成离线游戏全家桶，一个 ZIP 打包 **12 类游戏、14 个可玩版本**。解压后打开 `index.html`，就能玩贪吃蛇、俄罗斯方块、扫雷、数独、国际象棋、中国象棋等。 [下载游戏全家桶](https://github.com/howtocreat/Place-of-freedom/releases/download/v1.2.0/place-of-freedom-all-games-v1.2.0.zip)
 
 ### 代表项目
 
