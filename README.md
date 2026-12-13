@@ -8,7 +8,7 @@ I’m an undergraduate studying artificial intelligence at Macau University of S
 
 **December 11, 2026**
 
-- **Place of Freedom v1.3.0** adds English and Simplified Chinese to all **14 playable versions of 12 games** and the offline launcher. English is the default, and you can switch languages during play. [Download the all-games ZIP](https://github.com/howtocreat/Place-of-freedom/releases/download/v1.3.0/place-of-freedom-all-games-v1.3.0.zip)
+- **Place of Freedom v1.4.0** adds Starfall, Orchard Drop and Pine Pairs. The offline launcher now includes **17 playable versions of 15 games** in English and Simplified Chinese, plus three independent projects. [Download the ZIP](https://github.com/howtocreat/Place-of-freedom/releases/download/v1.4.0/place-of-freedom-all-games-v1.4.0.zip)
 
 **December 10, 2026**
 
@@ -38,7 +38,7 @@ My team won a **national second prize** in the undergraduate division of the **2
 
 **2026 年 12 月 11 日**
 
-- **Place of Freedom v1.3.0** 为 **12 类游戏的 14 个版本**及离线启动页加入英语和简体中文。默认英语，游玩中可随时切换语言。 [下载游戏全家桶](https://github.com/howtocreat/Place-of-freedom/releases/download/v1.3.0/place-of-freedom-all-games-v1.3.0.zip)
+- **Place of Freedom v1.4.0** 新增《星陨》《果园小站》和《松林连连看》。离线合集现有 **15 类游戏、17 个可玩版本**，均支持中英文，另收录 3 个自由创作项目。[下载合集 ZIP](https://github.com/howtocreat/Place-of-freedom/releases/download/v1.4.0/place-of-freedom-all-games-v1.4.0.zip)
 
 **2026 年 12 月 10 日**
 
